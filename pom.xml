@@ -52,7 +52,7 @@
         <liquibase-hibernate-package>org.gridsuite.actions.server</liquibase-hibernate-package>
         <sonar.organization>gridsuite</sonar.organization>
         <sonar.projectKey>org.gridsuite:actions-server</sonar.projectKey>
-
+        <filter.version>2.1.0</filter.version>
     </properties>
 
     <build>
